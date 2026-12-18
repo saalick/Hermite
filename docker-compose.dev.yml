@@ -1,0 +1,8 @@
+# Dev-only override for smoke tests. Use with:
+#   docker compose -f docker-compose.yml -f docker-compose.dev.yml up -d postgres
+# Exposes Postgres on 127.0.0.1:5433 so a Go binary running on the host can
+# connect without entering the compose network.
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:5433:5432"

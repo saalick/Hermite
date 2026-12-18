@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hermite">
+  <g fill="#0a0a0a">
+    <rect x="16" y="14" width="4" height="40" rx="1"/>
+    <rect x="23" y="14" width="4" height="40" rx="1"/>
+    <rect x="37" y="14" width="4" height="40" rx="1"/>
+    <rect x="44" y="14" width="4" height="40" rx="1"/>
+  </g>
+  <path d="M6 36 Q 32 14 58 36 Q 32 26 6 36 Z" fill="#0a0a0a"/>
+</svg>

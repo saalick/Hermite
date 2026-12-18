@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run build",
+  "installCommand": "npm ci",
+  "env": {
+    "AUTOPENTEST_API": "@hermite-go-url"
+  },
+  "build": {
+    "env": {
+      "AUTOPENTEST_API": "@hermite-go-url"
+    }
+  }
+}

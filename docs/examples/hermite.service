@@ -1,0 +1,25 @@
+[Unit]
+Description=HERMITE application
+After=network.target
+StartLimitIntervalSec=60
+StartLimitBurst=5
+
+[Service]
+Type=simple
+User=hermite
+Group=hermite
+WorkingDirectory=/opt/hermite
+Environment=HERMITE_JWT_KEY_DIR=/opt/hermite/keys
+ExecStart=/opt/hermite/hermite -addr 127.0.0.1:8787 -proxy 127.0.0.1:8788
+Restart=on-failure
+RestartSec=5s
+TimeoutStopSec=30s
+KillSignal=SIGTERM
+KillMode=control-group
+UMask=0002
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=hermite
+
+[Install]
+WantedBy=multi-user.target

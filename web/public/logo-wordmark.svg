@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -4 352 64" width="352" height="64" role="img" aria-label="HERMITE">
+  <g fill="#0a0a0a">
+    <rect x="0" y="6" width="8" height="48"/>
+    <rect x="32" y="6" width="8" height="48"/>
+    <rect x="8" y="26" width="24" height="8"/>
+    <rect x="50" y="6" width="8" height="48"/>
+    <rect x="58" y="6" width="34" height="8"/>
+    <rect x="58" y="26" width="30" height="8"/>
+    <rect x="58" y="46" width="34" height="8"/>
+    <rect x="104" y="6" width="8" height="48"/>
+    <rect x="112" y="6" width="26" height="8"/>
+    <rect x="130" y="14" width="8" height="12"/>
+    <rect x="112" y="26" width="26" height="8"/>
+  </g>
+  <path d="M128 32 L 148 54" stroke="#0a0a0a" stroke-width="8" stroke-linecap="square" fill="none"/>
+  <g fill="#0a0a0a">
+    <rect x="158" y="6" width="8" height="48"/>
+    <rect x="202" y="6" width="8" height="48"/>
+  </g>
+  <path d="M162 10 L 184 36 L 206 10" stroke="#0a0a0a" stroke-width="8" stroke-linejoin="miter" stroke-linecap="square" fill="none"/>
+  <g fill="#0a0a0a">
+    <rect x="222" y="6" width="8" height="48"/>
+    <rect x="240" y="6" width="42" height="8"/>
+    <rect x="257" y="14" width="8" height="40"/>
+    <rect x="294" y="6" width="8" height="48"/>
+    <rect x="302" y="6" width="34" height="8"/>
+    <rect x="302" y="26" width="30" height="8"/>
+    <rect x="302" y="46" width="34" height="8"/>
+  </g>
+</svg>

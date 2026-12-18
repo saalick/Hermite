@@ -1,0 +1,62 @@
+Hermite
+Copyright (C) 2026 Hermite Contributors
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU Affero General Public License, version 3, as published by
+the Free Software Foundation. See the LICENSE file for the full text.
+
+================================================================================
+Attribution and provenance
+================================================================================
+
+Hermite incorporates and builds upon the following upstream works. Their
+copyright, license, and author notices are preserved here as required.
+
+1. CyberStrike
+   - Copyright (C) 2026 Cyberstrike
+   - Website:   https://cyberstrike.io/
+   - Source:    https://github.com/CyberStrikeus/CyberStrike
+   - License:   GNU Affero General Public License, version 3 only (AGPL-3.0-only)
+   - Use in Hermite: Hermite ports offensive-security capabilities from
+     CyberStrike (the traffic signal/rule engine, HTTPQL, canary and
+     inject-probe engines, replay-safety guard, cross-exchange correlation, and
+     the agent tools that expose them; further capabilities are ported over
+     time per docs/MERGE_PLAN.md). Ports are translations of CyberStrike's
+     TypeScript into Go/Next.js; individual files carry a per-file change notice
+     (see the convention below).
+
+2. OpenCode
+   - The AI coding-agent substrate from which CyberStrike was forked
+     (CyberStrike's script/rebrand.ts documents the OpenCode -> CyberStrike
+     rebrand: @opencode-ai/* -> @cyberstrikeus/*, opencode.ai -> cyberstrike.io).
+   - Website:   https://opencode.ai/
+   - Source:    https://github.com/sst/opencode
+   - License:   MIT License (as published by the OpenCode authors / SST).
+   - Use in Hermite: code reaching Hermite through CyberStrike that originates
+     in OpenCode carries OpenCode's original MIT notice; see
+     THIRD_PARTY_NOTICES.md for the MIT license text. When Hermite ports code
+     that is OpenCode-derived, the exact upstream copyright line is taken from
+     the OpenCode repository at port time.
+
+3. ARTEX
+   - Hermite began as a Mac-native fork/rebrand of ARTEX.
+   - Use in Hermite: the bulk of the Hermite backend and web application derives
+     from ARTEX.
+
+================================================================================
+Per-file change-notice convention (required for all ported code)
+================================================================================
+
+Every source file that contains code ported from an upstream project keeps the
+upstream attribution and adds a Hermite change notice, for example:
+
+   // Ported from CyberStrike (AGPL-3.0-only, Copyright (C) 2026 Cyberstrike,
+   // https://cyberstrike.io/), itself a fork of OpenCode (https://opencode.ai).
+   // CyberStrike source: <path/in/cyberstrike>.
+   // Modified by the Hermite project, <YYYY-MM-DD>: <summary of the change>.
+   // Part of Hermite, licensed under AGPL-3.0-only. See LICENSE and NOTICE.
+
+When porting OpenCode-derived code, preserve OpenCode's original MIT header in
+addition to the CyberStrike and Hermite notices (keep both chains).
+
+The full texts of third-party licenses are in THIRD_PARTY_NOTICES.md.
