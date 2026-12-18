@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+vendor/
+
+# Build outputs
+dist/
+build/
+out/
+web/.next/
+web/out/
+web/webui/dist/
+*.exe
+*.test
+bin/
+
+# Env & secrets
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Runtime
+tmp/
+temp/
+coverage/
+.env.neon
+.neon
+
+# Secrets and local runtime state (never commit)
+keys/
+data/
+/hermite
+*.bak
